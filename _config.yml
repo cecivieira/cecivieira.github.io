@@ -21,7 +21,6 @@ authors:
     image-description: mulher negra sorridente com cabelos soltos cacheados na altura do ombro, usando óculos de grau redondos e um vestido vermelho escuro
 
 # Social media
-twitter: https://twitter.com/cecivieira
 github: https://github.com/cecivieira
 lattes: http://lattes.cnpq.br/9296198356646640
 linkedin: https://www.linkedin.com/in/cecivieira/
@@ -48,9 +47,10 @@ jekyll-archives:
   layout: archive
   permalinks:
     category: '/categoria/:name/'
+  title: Ana Cecília Vieira
     
 # Pagination 
-paginate: 30
+paginate: 9
 paginate_path: /page:num/
     
 # Other
