@@ -14,7 +14,7 @@ description: Fala sobre repositórios digitais de acesso aberto de dados de pesq
 toc: false
 beforetoc:
 ---
-> Nesse artigo você encontrará o conteúdo parcial da mesa "Como aproximar os dados da academia do jornalismo e das decisões políticas cotidianas?", referente a resposta dada por Ana Cecília Vieira à primeira pergunta da mediadora, durante o evento [CODA.BR](https://escoladedados.org/coda/coda2026/).
+> Nesse artigo você encontrará o conteúdo parcial da mesa "Como aproximar os dados da academia do jornalismo e das decisões políticas cotidianas?", referente a resposta dada à primeira pergunta da mediadora, durante o evento [CODA.BR](https://escoladedados.org/coda/coda2026/).
 
 **Pergunta 1: Quais iniciativas e práticas concretas, seja dentro das universidades, em comunidades de dados abertos ou em projetos de divulgação científica, você tem visto como bem-sucedidas para documentar dados de pesquisas, e transformar em informações acessíveis e reutilizáveis para quem está fora da academia?**
 
