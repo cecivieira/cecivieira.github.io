@@ -7,10 +7,10 @@ lang: pt-br
 translated-es: 
 translated-en: 
 translated-ptbr: 
-categories: [dados abertos de pesquisa, ciência aberta]
+categories: [dados abertos de pesquisa, ciência aberta, geração cidadã de dados]
 tags: [palestra]
 image: https://res.cloudinary.com/damhz6skt/image/upload/v1795293396/capas-site/17896944_5926873_odil4o.jpg
-description: Fala sobre repositórios digitais de acesso aberto de dados de pesquisa, apresentada na mesa "Como aproximar os dados da academia do jornalismo e das decisões políticas cotidianas?" durante o Coda.Br 2026
+description: Fala sobre repositórios digitais de acesso aberto de dados de pesquisa, apresentada na mesa "Como aproximar os dados da academia do jornalismo e das decisões políticas cotidianas?" durante o Coda.Br 2026.
 toc: false
 beforetoc:
 ---
