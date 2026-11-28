@@ -8,6 +8,7 @@ google_analytics: 'G-PEG4L84NMR'
 # mailchimp-list: 
 include: ["_pages"]
 permalink: /:title/
+title: Ana Cecília Vieira
 languages: ['pt-br', 'es', 'en']
 
 # Author
@@ -47,7 +48,6 @@ jekyll-archives:
   layout: archive
   permalinks:
     category: '/categoria/:name/'
-  title: Ana Cecília Vieira
     
 # Pagination 
 paginate: 9
